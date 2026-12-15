@@ -45,6 +45,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 |---|:---:|:---:|:---:|
 | 16 effects, including Music Pulse | ✅ | ✅ | ✅ |
 | Live on-screen keyboard preview | ✅ | ✅ | ✅ |
+| Choose which way effects travel: left to right, top to bottom, diagonals and more | ✅ | ✅ | ✅ |
 | Unlimited profiles, import and share | ✅ | ✅ | ✅ |
 | Tray app, start at login, hotkeys, idle lights-off | ✅ | ✅ | ✅ |
 | **Key Reactions**: Key Fade, Ripple, Cross, Spread, Typing Heatmap | | ✅ | ✅ |
@@ -52,7 +53,9 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 | **Auto-switch profiles** when a game or app is in front (Windows only) | | ✅ | ✅ |
 | No support reminders | | ✅ | ✅ |
 | **Your whole setup**: mouse, headset, mousepad, RAM, motherboard, graphics card, fans, coolers, LED strips | | | ✅ |
-| **Lights on your home network**: WLED strips, Philips Hue (beta), Govee (beta) | | | ✅ |
+| **Lights on your home network**: WLED, Philips Hue, Govee, Nanoleaf, LIFX, Yeelight (beta), plus DDP and E1.31 LED controllers | | | ✅ |
+| **A different look on each device**: its own effect, colours, speed and live preview, saved in each profile | | | ✅ |
+| Optional Razer (through Synapse) and Corsair (through iCUE) support | | | ✅ |
 | Every effect in sync across all your devices | | | ✅ |
 | Lights up | Keyboard | Keyboard | Everything OpenRGB can see |
 
@@ -90,6 +93,14 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 - **WLED** LED strips (WLED is free software many DIY light strips run)
 - **Philips Hue** bulbs, through your Hue bridge (beta)
 - **Govee** lights with "LAN Control" switched on in the Govee app (beta)
+- **Nanoleaf** panels (Shapes, Canvas, Elements, Lines, Light Panels), every panel lit separately (beta)
+- **LIFX** bulbs and strips (beta)
+- **Yeelight** lights with "LAN Control" switched on (beta). They follow slowly, about one change a second
+- **LED controllers** that speak DDP or E1.31 (sACN), such as ESPixelStick and Falcon (beta)
+
+**Optional brand apps (ULTIMATE).** If OpenRGB doesn't light your Razer or Corsair gear, Keyflare RGB can go through Razer Synapse or Corsair iCUE instead. Heads up: those apps are big and must stay running in the background, so this is off until you switch it on.
+
+**Each device, its own look (ULTIMATE).** The app opens on your devices. Pick one to see its own live preview, then let it follow your keyboard, give it its own effect, colours and speed, or switch it off. Each profile remembers every device, so switching profiles changes your whole setup at once.
 
 **Good to know, honestly:**
 
@@ -121,7 +132,7 @@ No. There is no sign-in, no telemetry (usage tracking) and no ads.
 - Once a day to look for a new version on GitHub. You can turn that off in Settings.
 
 **What about network lights?**
-With ULTIMATE, the app talks to the WLED, Hue and Govee lights you add, directly over your own home network. Nothing about them is sent anywhere else.
+With ULTIMATE, the app talks to the network lights you add (WLED, Hue, Govee, Nanoleaf, LIFX, Yeelight, DDP and E1.31), directly over your own home network. Nothing about them is sent anywhere else.
 
 Full details: [Privacy Policy](https://volkov-dev.github.io/keyflare-rgb/legal.html#privacy) · [Terms](https://volkov-dev.github.io/keyflare-rgb/legal.html#terms) · [Refund Policy](https://volkov-dev.github.io/keyflare-rgb/legal.html#refunds)
 
@@ -141,4 +152,4 @@ Full details: [Privacy Policy](https://volkov-dev.github.io/keyflare-rgb/legal.h
 
 Keyflare RGB is closed source and free to use. © 2026 Volkov-Dev. All rights reserved. See the [license](LICENSE.txt) for the full terms. Keyflare RGB was previously called Keyflare.
 
-Keyflare RGB uses [OpenRGB](https://openrgb.org) (GPLv2) as its lighting engine. OpenRGB is downloaded separately and runs as its own program. Keyflare RGB is not affiliated with OpenRGB, ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX, Philips, Govee, WLED or any other brand mentioned here.
+Keyflare RGB uses [OpenRGB](https://openrgb.org) (GPLv2) as its lighting engine. OpenRGB is downloaded separately and runs as its own program. Keyflare RGB is not affiliated with OpenRGB, ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX, Philips, Govee, Nanoleaf, LIFX, Yeelight, WLED or any other brand mentioned here.

@@ -19,7 +19,7 @@
 <link rel="icon" href="logo.png">
 <link rel="canonical" href="https://volkov-dev.github.io/keyflare-rgb/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://volkov-dev.github.io/keyflare-rgb/#website","name":"Keyflare RGB","alternateName":["Keyflare","KeyFlare RGB"],"url":"https://volkov-dev.github.io/keyflare-rgb/","publisher":{"@id":"https://volkov-dev.github.io/#org"}},{"@type":"Organization","@id":"https://volkov-dev.github.io/#org","name":"Volkov-Dev","alternateName":["Volkov Dev","VolkovDev"],"url":"https://volkov-dev.github.io/","logo":"https://volkov-dev.github.io/keyflare-rgb/logo.png","email":"keyflarergb.support@gmail.com","sameAs":["https://github.com/Volkov-Dev"]},{"@type":"SoftwareApplication","name":"Keyflare RGB","alternateName":["Keyflare","KeyFlare RGB","Keyflare-RGB"],"applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11, macOS (beta), Linux (beta)","description":"Free, lightweight RGB app for your keyboard. Pay once to sync mouse, RAM, motherboard, GPU, fans and LED strips across brands. No account, no subscription.","url":"https://volkov-dev.github.io/keyflare-rgb/","downloadUrl":"https://github.com/Volkov-Dev/keyflare-rgb/releases/latest","image":"https://volkov-dev.github.io/keyflare-rgb/logo.png","softwareVersion":"4.1","author":{"@id":"https://volkov-dev.github.io/#org"},"publisher":{"@id":"https://volkov-dev.github.io/#org"},"offers":[{"@type":"Offer","name":"Keyflare RGB (free)","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Keyflare RGB Pro (one-time)","price":"5","priceCurrency":"USD"},{"@type":"Offer","name":"Keyflare RGB ULTIMATE (one-time)","price":"10","priceCurrency":"USD"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://volkov-dev.github.io/keyflare-rgb/#website","name":"Keyflare RGB","alternateName":["Keyflare","KeyFlare RGB"],"url":"https://volkov-dev.github.io/keyflare-rgb/","publisher":{"@id":"https://volkov-dev.github.io/#org"}},{"@type":"Organization","@id":"https://volkov-dev.github.io/#org","name":"Volkov-Dev","alternateName":["Volkov Dev","VolkovDev"],"url":"https://volkov-dev.github.io/","logo":"https://volkov-dev.github.io/keyflare-rgb/logo.png","email":"keyflarergb.support@gmail.com","sameAs":["https://github.com/Volkov-Dev"]},{"@type":"SoftwareApplication","name":"Keyflare RGB","alternateName":["Keyflare","KeyFlare RGB","Keyflare-RGB"],"applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11, macOS (beta), Linux (beta)","description":"Free, lightweight RGB app for your keyboard. Pay once to sync mouse, RAM, motherboard, GPU, fans and LED strips across brands. No account, no subscription.","url":"https://volkov-dev.github.io/keyflare-rgb/","downloadUrl":"https://github.com/Volkov-Dev/keyflare-rgb/releases/latest","image":"https://volkov-dev.github.io/keyflare-rgb/logo.png","softwareVersion":"4.3","author":{"@id":"https://volkov-dev.github.io/#org"},"publisher":{"@id":"https://volkov-dev.github.io/#org"},"offers":[{"@type":"Offer","name":"Keyflare RGB (free)","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Keyflare RGB Pro (one-time)","price":"5","priceCurrency":"USD"},{"@type":"Offer","name":"Keyflare RGB ULTIMATE (one-time)","price":"10","priceCurrency":"USD"}]}]}
 </script>
 <style>
   :root{
@@ -274,7 +274,7 @@
       <div class="card"><div class="ic">🖱️</div><h3>Desk gear</h3><p>Mice, headsets, headset stands and mousepads.</p></div>
       <div class="card"><div class="ic">🧩</div><h3>Inside your PC</h3><p>RAM, motherboards and graphics cards.</p></div>
       <div class="card"><div class="ic">🌀</div><h3>Fans and strips</h3><p>Fans, coolers, ARGB controllers (the hubs that drive addressable lights) and LED strips.</p></div>
-      <div class="card"><div class="ic">💡</div><h3>Lights in your room</h3><p>WLED strips, plus Philips Hue<span class="beta">BETA</span> and Govee<span class="beta">BETA</span> lights on your home network.</p></div>
+      <div class="card"><div class="ic">💡</div><h3>Lights in your room</h3><p>WLED, Philips Hue, Govee, Nanoleaf, LIFX and Yeelight lights<span class="beta">BETA</span>, plus DDP and E1.31 LED controllers, on your home network.</p></div>
     </div>
     <div class="note">
       <h3>Good to know before you buy</h3>
@@ -283,7 +283,8 @@
         <li>It works with hundreds of devices from all major brands, through <a href="https://openrgb.org" target="_blank" rel="noopener">OpenRGB</a>, the free lighting engine inside. No app covers every device ever made, so please check the <a href="https://openrgb.org/devices.html" target="_blank" rel="noopener">official list</a>.</li>
         <li>On Windows, RAM and some motherboards may need <a href="https://pawnio.eu/" target="_blank" rel="noopener">PawnIO</a>, a small free driver (a helper that lets Windows talk to those parts).</li>
         <li>Hue lights change color smoothly rather than instantly. That's how Hue bridges work. Hue and Govee lights follow the overall color of your effect and stay off until you switch them on.</li>
-        <li>Brand apps like Armoury Crate or iCUE need to be closed, because only one app can control a light at a time.</li>
+        <li><b>A different look on each device.</b> Pick a device to see its own live preview, then let it follow your keyboard, give it its own effect and colours, or switch it off. Each profile remembers it.</li>
+        <li>Brand apps like Armoury Crate or iCUE need to be closed, because only one app can control a light at a time. The exception: if OpenRGB can't light your Razer or Corsair gear, you can switch on Razer Synapse or Corsair iCUE support instead (those apps must keep running).</li>
       </ul>
     </div>
     <p class="center"><a class="btn main" href="#pricing">See ULTIMATE pricing</a></p>
@@ -302,6 +303,7 @@
         <ul>
           <li>16 lighting effects, including Music Pulse</li>
           <li>Live on-screen keyboard preview</li>
+          <li>Choose which way effects travel</li>
           <li>Unlimited profiles</li>
           <li>Tray app, hotkeys, start with Windows</li>
           <li>Lights off when idle</li>
@@ -329,7 +331,8 @@
         <ul>
           <li>Everything in Pro</li>
           <li>Mouse, headset, headset stand, mousepad, RAM, motherboard, graphics card, fans, coolers and LED strips</li>
-          <li>WLED strips, Philips Hue (beta) and Govee (beta) lights</li>
+          <li>WLED, Hue, Govee, Nanoleaf, LIFX and Yeelight lights (beta), plus DDP and E1.31 controllers</li>
+          <li>A different effect, colours and speed on each device, saved per profile</li>
           <li>Every effect in sync across all your devices</li>
           <li>Yours for life. No subscription</li>
         </ul>
@@ -358,7 +361,7 @@
     <h2>Questions</h2>
     <p class="sub">Short answers to what people ask most.</p>
     <details><summary>Will it work with my keyboard?</summary><p>Keyflare RGB works with any keyboard that OpenRGB supports, which is hundreds of models. Check the <a href="https://openrgb.org/devices.html" target="_blank" rel="noopener">official list</a>. Per-key effects need a per-key RGB keyboard; zone-lit keyboards show effects by zone.</p></details>
-    <details><summary>Will ULTIMATE work with my other devices?</summary><p>ULTIMATE lights up the devices OpenRGB can see on your PC: mice, headsets, mousepads, RAM, motherboards, graphics cards, fans, coolers and LED strips from all major brands, plus WLED, Philips Hue (beta) and Govee (beta) lights. No app covers every device, so the free app's Devices page shows you exactly what ULTIMATE can light up on your PC before you pay.</p></details>
+    <details><summary>Will ULTIMATE work with my other devices?</summary><p>ULTIMATE lights up the devices OpenRGB can see on your PC: mice, headsets, mousepads, RAM, motherboards, graphics cards, fans, coolers and LED strips from all major brands, plus WLED, Philips Hue, Govee, Nanoleaf, LIFX and Yeelight lights (beta), DDP and E1.31 LED controllers, and optional Razer and Corsair support. No app covers every device, so the free app's Devices page shows you exactly what ULTIMATE can light up on your PC before you pay.</p></details>
     <details><summary>Is it an alternative to SignalRGB, iCUE, Armoury Crate or Synapse?</summary><p>For lighting, yes: one small app, many brands, no account and no subscription. Keyflare RGB only does lighting. It doesn't set fan speeds, macros or mouse DPI, and it doesn't mirror your screen or hook into games. If you only kept a brand app for the lights, you can close it.</p></details>
     <details><summary>Does Keyflare RGB record what I type?</summary><p>No. It only notices which key was pressed so it can light it up. It never stores or sends what you type.</p></details>
     <details><summary>Does it go online? Do I need an account?</summary><p>No account, no telemetry (usage tracking), no ads. It goes online only to check a Pro or ULTIMATE license key with Polar, our payment provider, and once a day to look for a new version (you can turn that off in Settings). With ULTIMATE, it also talks to the lights you add, over your own home network.</p></details>
@@ -392,7 +395,7 @@
 
 <footer>
   <div class="wrap">
-    <span>© 2026 <a href="https://volkov-dev.github.io/">Volkov-Dev</a>. All rights reserved. Keyflare RGB is closed source and free to use. It is not affiliated with OpenRGB, ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX, Philips, Govee, WLED or any other brand named here.</span>
+    <span>© 2026 <a href="https://volkov-dev.github.io/">Volkov-Dev</a>. All rights reserved. Keyflare RGB is closed source and free to use. It is not affiliated with OpenRGB, ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX, Philips, Govee, Nanoleaf, LIFX, Yeelight, WLED or any other brand named here.</span>
     <span>
       <a href="https://github.com/Volkov-Dev/keyflare-rgb" target="_blank" rel="noopener">GitHub</a> ·
       <a href="https://github.com/Volkov-Dev/keyflare-rgb/releases">All downloads</a> ·
