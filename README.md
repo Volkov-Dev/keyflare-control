@@ -2,7 +2,7 @@
 
 <h1 align="center">Keyflare RGB</h1>
 
-<p align="center"><b>One lightweight app for all your RGB. No bloat, no account, no subscription.</b></p>
+<p align="center"><b>One lightweight app for all your RGB, and now your fans. No bloat, no account, no subscription.</b></p>
 
 <p align="center">
   <a href="https://volkov-dev.github.io/keyflare-rgb/"><b>Website</b></a> ·
@@ -26,6 +26,7 @@ Armoury Crate, iCUE, Synapse, G HUB: every brand wants you to install its own he
 - 🔀 **One app for many brands.** Works with hundreds of devices from ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX and more, through [OpenRGB](https://openrgb.org) (the free lighting engine Keyflare RGB uses).
 - 💸 **Free to use, pay once for more.** No subscription, ever. Pro and ULTIMATE are one-time unlocks.
 - ✨ **Actually fun.** 16 free effects, music-reactive lighting, and keys that light up as you type.
+- 🌀 **Fan control (new, Windows, beta).** Quiet while you work, cool while you play. Presets are free; your own fan curves come with ULTIMATE.
 
 ## See it live
 
@@ -51,12 +52,15 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 | **Key Reactions**: Key Fade, Ripple, Cross, Spread, Typing Heatmap | | ✅ | ✅ |
 | **Every music effect**: Spectrum, Center Bars, Music Rainbow | | ✅ | ✅ |
 | **Auto-switch profiles** when a game or app is in front (Windows only) | | ✅ | ✅ |
+| **Fan control** (Windows, beta): live temperatures and fan speeds, Quiet / Balanced / Performance presets, smooth response time | ✅ | ✅ | ✅ |
+| A **fan mode for each profile**, so your game's profile turns on Performance fans by itself (Windows) | | ✅ | ✅ |
 | No support reminders | | ✅ | ✅ |
 | **Your whole setup**: mouse, headset, mousepad, RAM, motherboard, graphics card, fans, coolers, LED strips | | | ✅ |
 | **Lights on your home network**: WLED, Philips Hue, Govee, Nanoleaf, LIFX, Yeelight (beta), plus DDP and E1.31 LED controllers | | | ✅ |
 | **A different look on each device**: its own effect, colours, speed and live preview, saved in each profile | | | ✅ |
 | Optional Razer (through Synapse) and Corsair (through iCUE) support | | | ✅ |
 | Every effect in sync across all your devices | | | ✅ |
+| **Your own fan curves** for every fan: follow the CPU, GPU or motherboard, rename fans, test with one click (Windows, beta) | | | ✅ |
 | Lights up | Keyboard | Keyboard | Everything OpenRGB can see |
 
 - **Everything free stays free.** Pro and ULTIMATE are one-time purchases, not subscriptions. They are how you help keep Keyflare RGB going.
@@ -102,6 +106,13 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 
 **Each device, its own look (ULTIMATE).** The app opens on your devices. Pick one to see its own live preview, then let it follow your keyboard, give it its own effect, colours and speed, or switch it off. Each profile remembers every device, so switching profiles changes your whole setup at once.
 
+**Fan control (Windows, beta).** Keyflare RGB can also set your fan speeds, on most desktop motherboards. It needs [PawnIO](https://pawnio.eu/), a small free driver, and Windows asks for permission each time fan control starts. Safety comes first:
+
+- Fans never drop below 30 %, and go to full speed at 85 °C or if a temperature sensor stops reading.
+- When Keyflare RGB closes, your motherboard takes over again.
+- Pumps and graphics card fans are left alone, and laptops are view-only. Pump on a normal fan header? Switch it to "Leave alone" in the app.
+- Playing FACEIT games? FACEIT may block PawnIO, so turn fan control off and remove PawnIO first.
+
 **Good to know, honestly:**
 
 - No app supports every device ever made, and new products come out every week. Please check yours first: [openrgb.org/devices.html](https://openrgb.org/devices.html) is the official, always up-to-date list.
@@ -118,6 +129,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 | OpenRGB | Installed automatically | Install [OpenRGB](https://openrgb.org) to Applications | Install OpenRGB (AppImage or your distro's package) with its udev rules |
 | Key Reactions | Yes | Allow Input Monitoring + Accessibility | X11 sessions (Wayland blocks key detection) |
 | Auto-switch by app | Yes | Not yet | Not yet |
+| Fan control | Yes (beta) | No | No |
 
 ## Privacy
 
@@ -132,6 +144,8 @@ No. There is no sign-in, no telemetry (usage tracking) and no ads.
 - Once a day to look for a new version on GitHub. You can turn that off in Settings.
 
 **What about network lights?**
+Fan control reads your temperatures and fan speeds on your own PC, through a small helper that runs with administrator rights. Nothing about it is sent anywhere.
+
 With ULTIMATE, the app talks to the network lights you add (WLED, Hue, Govee, Nanoleaf, LIFX, Yeelight, DDP and E1.31), directly over your own home network. Nothing about them is sent anywhere else.
 
 Full details: [Privacy Policy](https://volkov-dev.github.io/keyflare-rgb/legal.html#privacy) · [Terms](https://volkov-dev.github.io/keyflare-rgb/legal.html#terms) · [Refund Policy](https://volkov-dev.github.io/keyflare-rgb/legal.html#refunds)
@@ -152,4 +166,4 @@ Full details: [Privacy Policy](https://volkov-dev.github.io/keyflare-rgb/legal.h
 
 Keyflare RGB is closed source and free to use. © 2026 Volkov-Dev. All rights reserved. See the [license](LICENSE.txt) for the full terms. Keyflare RGB was previously called Keyflare.
 
-Keyflare RGB uses [OpenRGB](https://openrgb.org) (GPLv2) as its lighting engine. OpenRGB is downloaded separately and runs as its own program. Keyflare RGB is not affiliated with OpenRGB, ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX, Philips, Govee, Nanoleaf, LIFX, Yeelight, WLED or any other brand mentioned here.
+Keyflare RGB uses [OpenRGB](https://openrgb.org) (GPLv2) as its lighting engine. OpenRGB is downloaded separately and runs as its own program. Keyflare RGB is not affiliated with OpenRGB, ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX, Philips, Govee, Nanoleaf, LIFX, Yeelight, WLED or any other brand mentioned here. Fan control uses [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL 2.0, unmodified); PawnIO is installed separately.
