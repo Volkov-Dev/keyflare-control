@@ -73,6 +73,19 @@
     60%,100%{background:#1a2445;box-shadow:none}
   }
 
+  /* Safety */
+  .safenote{max-width:820px;margin:0 auto 28px;background:var(--panel);border:1px solid var(--border);border-left:4px solid var(--cyan);border-radius:16px;padding:24px 26px}
+  .safenote h3{font-size:18px;margin-bottom:8px}
+  .safenote p{color:var(--muted);font-size:15px;margin-top:8px}
+  .safenote p.sign{color:var(--text);font-style:italic}
+  .vt{max-width:820px;margin:28px auto 0;background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:22px 24px}
+  .vt h3{font-size:18px;margin-bottom:4px}
+  .vt > p{color:var(--muted);font-size:15px;margin-bottom:12px}
+  .vt ul{list-style:none}
+  .vt li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;padding:12px 0;border-top:1px solid rgba(36,48,90,.6)}
+  .vt li b{display:block;font-size:15px}
+  .vt code{display:block;font:12px/1.4 Consolas,"SF Mono",monospace;color:var(--muted);word-break:break-all;max-width:600px}
+  .vt .ok{color:#7CF2A8;font-size:14px;font-weight:700;white-space:nowrap}
   /* Sections */
   section{padding:80px 0}
   h2{font-size:clamp(28px,4vw,40px);text-align:center;margin-bottom:12px}
@@ -354,8 +367,41 @@
     <p class="sub">Keyflare RGB uses OpenRGB as its lighting engine. On Windows, Setup installs it for you.</p>
     <div class="steps">
       <div class="step"><h3>Close your old RGB app</h3><p>Armoury Crate, iCUE, Synapse or SignalRGB. Only one app can control your lights at a time.</p></div>
-      <div class="step"><h3>Download and install</h3><p>Run Keyflare-Setup.exe. If Windows shows "Windows protected your PC", click More info, then Run anyway.</p></div>
+      <div class="step"><h3>Download and install</h3><p>Run Keyflare-Setup.exe. If Windows shows "Windows protected your PC", click More info, then Run anyway. <a href="#safety">Why?</a></p></div>
       <div class="step"><h3>Pick an effect</h3><p>Choose a look, tweak the colors, and you're done. Keyflare RGB remembers it every time you start your PC.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="safety">
+  <div class="wrap">
+    <h2>Safe to install, nothing to hide</h2>
+    <p class="sub">Windows may show a warning the first time you run Keyflare RGB. Here's why, and how you can check every download yourself.</p>
+
+    <div class="safenote">
+      <h3>A note from the developer</h3>
+      <p>Keyflare RGB is made by one independent developer. To make that Windows warning go away, I'd need to pay Microsoft a monthly fee for code signing (a digital signature that tells Windows who published an app). I've chosen not to, so Keyflare RGB can stay free and the upgrades can stay cheap.</p>
+      <p>The warning only means Windows doesn't recognize the publisher yet. It doesn't mean anything was found in the file. I'd rather earn your trust by being open with you, so everything you need to check is below.</p>
+      <p class="sign">Thank you for giving a small app a chance. — Volkov-Dev</p>
+    </div>
+
+    <div class="grid">
+      <div class="card"><div class="ic">🛠️</div><h3>Built by GitHub, not by hand</h3><p>Every download is built automatically on GitHub's servers and published straight to the official releases page. Nothing is rebuilt or swapped on a personal PC.</p></div>
+      <div class="card"><div class="ic">🔍</div><h3>Checked by about 70 antivirus engines</h3><p>Each release is checked on VirusTotal, a free Google service that runs a file through dozens of antivirus scanners at once. The reports are linked below.</p></div>
+      <div class="card"><div class="ic">🔒</div><h3>Nothing collected</h3><p>No account, no telemetry (usage tracking), no ads, and it never records what you type. The <a href="https://volkov-dev.github.io/keyflare-rgb/legal.html#privacy">privacy policy</a> lists everything it contacts.</p></div>
+      <div class="card"><div class="ic">🛡️</div><h3>Runs as a normal app</h3><p>Keyflare RGB installs just for you and needs no admin rights. Only the optional fan control asks Windows for permission, because changing fan speeds requires it.</p></div>
+    </div>
+
+    <div class="vt" id="virustotal">
+      <h3>See the scan reports</h3>
+      <p>Every new release is uploaded to VirusTotal automatically, and the results are added to its release notes with a link to the full report for each file. You'll also find each file's SHA-256 fingerprint there, a code unique to that exact file. If yours matches, it's exactly the file I published.</p>
+      <p>Nearly every engine finds nothing. One or two "heuristic" scanners, which guess from patterns instead of looking for known threats, sometimes flag apps built with Python, like this one. That's a well-known false positive, and I report it to the antivirus company when it happens.</p>
+      <a class="btn small" href="https://github.com/Volkov-Dev/keyflare-rgb/releases/latest" target="_blank" rel="noopener" style="margin-top:6px">See the latest scan reports</a>
+    </div>
+
+    <div class="grid" style="margin-top:28px">
+      <div class="card"><h3>If Windows says "Windows protected your PC"</h3><p>Click <b>More info</b>, then <b>Run anyway</b>. It may show again after an update, until enough people have installed that version.</p></div>
+      <div class="card"><h3>If your antivirus complains</h3><p>Some antivirus apps are wary of new, unsigned apps and can flag them by mistake (a "false positive"). Email <a href="mailto:keyflarergb.support@gmail.com">keyflarergb.support@gmail.com</a> with your antivirus name and I'll report it to them.</p></div>
     </div>
   </div>
 </section>
@@ -370,7 +416,7 @@
     <details><summary>Can Keyflare RGB control my fan speeds?</summary><p>Yes, on Windows, in beta, on most desktop motherboards. Turn it on in the Fans page. It needs <a href="https://pawnio.eu/" target="_blank" rel="noopener">PawnIO</a>, a small free driver, and Windows asks for permission each time it starts. Fans never drop below 30 %, go to full speed at 85 °C or if a sensor stops reading, and your motherboard takes over again when Keyflare RGB closes. Pumps and graphics card fans are left alone, and laptops are view-only. Presets are free; your own fan curves come with ULTIMATE.</p></details>
     <details><summary>Does Keyflare RGB record what I type?</summary><p>No. It only notices which key was pressed so it can light it up. It never stores or sends what you type.</p></details>
     <details><summary>Does it go online? Do I need an account?</summary><p>No account, no telemetry (usage tracking), no ads. It goes online only to check a Pro or ULTIMATE license key with Polar, our payment provider, and once a day to look for a new version (you can turn that off in Settings). With ULTIMATE, it also talks to the lights you add, over your own home network.</p></details>
-    <details><summary>Why does Windows warn me during install?</summary><p>Keyflare RGB is from a small independent developer and isn't code-signed yet, so Windows doesn't recognize it. Click More info, then Run anyway. You can scan the download on <a href="https://www.virustotal.com" target="_blank" rel="noopener">VirusTotal</a> first.</p></details>
+    <details><summary>Why does Windows warn me during install?</summary><p>Keyflare RGB isn't code-signed, because that means paying Microsoft a monthly fee, and I'd rather keep the app free and the upgrades cheap. Windows simply doesn't recognize the publisher yet. Click More info, then Run anyway. Every release is checked on VirusTotal; see <a href="#safety">Safe to install</a> for the reports.</p></details>
     <details><summary>Are Pro and ULTIMATE subscriptions?</summary><p>No. You pay once and it's yours: US$5 for Pro, US$10 for ULTIMATE. Your license key unlocks it in the app.</p></details>
     <details><summary>Can I get a refund?</summary><p>Yes, within 14 days, if Pro or ULTIMATE doesn't work with your supported device and we can't fix it together. Email <a href="mailto:keyflarergb.support@gmail.com">keyflarergb.support@gmail.com</a>. Full details in the <a href="https://volkov-dev.github.io/keyflare-rgb/legal.html#refunds">refund policy</a>.</p></details>
     <details><summary>I already have Pro. How do I get ULTIMATE?</summary><p>You get US$5 off, so ULTIMATE costs you just US$5 more. Open the Pro &amp; ULTIMATE page in the app to find your upgrade code. You'll get a new license key to paste in.</p></details>
