@@ -8,18 +8,18 @@
 <meta name="author" content="Volkov-Dev">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Keyflare Control">
-<meta property="og:url" content="https://volkov-dev.github.io/keyflare-rgb/">
+<meta property="og:url" content="https://volkov-dev.github.io/keyflare-control/">
 <meta property="og:title" content="Keyflare Control: one lightweight app for your PC's lights and fans">
 <meta property="og:description" content="One small app instead of a different RGB suite for every brand. Free for your keyboard, one-time upgrade for your whole setup. No account, no bloat, no subscription.">
-<meta property="og:image" content="https://volkov-dev.github.io/keyflare-rgb/logo.png">
+<meta property="og:image" content="https://volkov-dev.github.io/keyflare-control/logo.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Keyflare Control: one lightweight app for your PC's lights and fans">
 <meta name="twitter:description" content="One small app instead of a different RGB suite for every brand. Free for your keyboard, one-time upgrade for your whole setup. No account, no bloat, no subscription.">
-<meta name="twitter:image" content="https://volkov-dev.github.io/keyflare-rgb/logo.png">
+<meta name="twitter:image" content="https://volkov-dev.github.io/keyflare-control/logo.png">
 <link rel="icon" href="logo.png">
-<link rel="canonical" href="https://volkov-dev.github.io/keyflare-rgb/">
+<link rel="canonical" href="https://volkov-dev.github.io/keyflare-control/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://volkov-dev.github.io/keyflare-rgb/#website","name":"Keyflare Control","alternateName":["Keyflare","Keyflare RGB","KeyFlare RGB"],"url":"https://volkov-dev.github.io/keyflare-rgb/","publisher":{"@id":"https://volkov-dev.github.io/#org"}},{"@type":"Organization","@id":"https://volkov-dev.github.io/#org","name":"Volkov-Dev","alternateName":["Volkov Dev","VolkovDev"],"url":"https://volkov-dev.github.io/","logo":"https://volkov-dev.github.io/keyflare-rgb/logo.png","email":"keyflarergb.support@gmail.com","sameAs":["https://github.com/Volkov-Dev"]},{"@type":"SoftwareApplication","name":"Keyflare Control","alternateName":["Keyflare","Keyflare RGB","KeyFlare RGB","Keyflare-RGB"],"applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11, macOS (beta), Linux (beta)","description":"Free, lightweight RGB app for your keyboard, with fan control on Windows (beta). Pay once to sync mouse, RAM, motherboard, GPU, fans and LED strips across brands. No account, no subscription.","url":"https://volkov-dev.github.io/keyflare-rgb/","downloadUrl":"https://github.com/Volkov-Dev/keyflare-rgb/releases/latest","image":"https://volkov-dev.github.io/keyflare-rgb/logo.png","softwareVersion": "4.8","author":{"@id":"https://volkov-dev.github.io/#org"},"publisher":{"@id":"https://volkov-dev.github.io/#org"},"offers":[{"@type":"Offer","name":"Keyflare Control (free)","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Keyflare Control Pro (one-time)","price":"5","priceCurrency":"USD"},{"@type":"Offer","name":"Keyflare Control ULTIMATE (one-time)","price":"10","priceCurrency":"USD"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://volkov-dev.github.io/keyflare-control/#website","name":"Keyflare Control","alternateName":["Keyflare","Keyflare RGB","KeyFlare RGB"],"url":"https://volkov-dev.github.io/keyflare-control/","publisher":{"@id":"https://volkov-dev.github.io/#org"}},{"@type":"Organization","@id":"https://volkov-dev.github.io/#org","name":"Volkov-Dev","alternateName":["Volkov Dev","VolkovDev"],"url":"https://volkov-dev.github.io/","logo":"https://volkov-dev.github.io/keyflare-control/logo.png","email":"keyflarergb.support@gmail.com","sameAs":["https://github.com/Volkov-Dev"]},{"@type":"SoftwareApplication","name":"Keyflare Control","alternateName":["Keyflare","Keyflare RGB","KeyFlare RGB","Keyflare-RGB"],"applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11, macOS (beta), Linux (beta)","description":"Free, lightweight RGB app for your keyboard, with fan control on Windows (beta). Pay once to sync mouse, RAM, motherboard, GPU, fans and LED strips across brands. No account, no subscription.","url":"https://volkov-dev.github.io/keyflare-control/","downloadUrl":"https://github.com/Volkov-Dev/keyflare-control/releases/latest","image":"https://volkov-dev.github.io/keyflare-control/logo.png","softwareVersion": "4.9","author":{"@id":"https://volkov-dev.github.io/#org"},"publisher":{"@id":"https://volkov-dev.github.io/#org"},"offers":[{"@type":"Offer","name":"Keyflare Control (free)","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Keyflare Control Pro (one-time)","price":"5","priceCurrency":"USD"},{"@type":"Offer","name":"Keyflare Control ULTIMATE (one-time)","price":"10","priceCurrency":"USD"}]}]}
 </script>
 <style>
   :root{
@@ -35,8 +35,8 @@
 
   /* Nav */
   nav{position:sticky;top:0;z-index:10;background:rgba(10,15,31,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px;color:var(--text);font-size:18px}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px;color:var(--text);font-size:18px;white-space:nowrap}
   .brand img{width:34px;height:34px;border-radius:8px}
   nav ul{display:flex;gap:26px;list-style:none}
   nav ul a{color:var(--muted);font-size:15px;white-space:nowrap}
@@ -152,10 +152,16 @@
   .clip p{padding:12px 14px;font-size:14px;color:var(--muted)}
   .clip p b{display:block;color:var(--text);font-size:15px;margin-bottom:2px}
   @media (max-width:900px){.live{grid-template-columns:repeat(2,1fr)}}
+  .shots{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .shot{margin:0;background:var(--panel);border:1px solid var(--border);border-radius:16px;overflow:hidden}
+  .shot img{display:block;width:100%;height:auto}
+  .shot figcaption{padding:12px 16px;font-size:14px;color:var(--muted)}
+  .shot figcaption b{display:block;color:var(--text);font-size:15px;margin-bottom:2px}
+  @media (max-width:760px){.shots{grid-template-columns:1fr}}
   .setupvid{max-width:400px;margin:0 auto 40px}
   .setupvid video{display:block;width:100%;aspect-ratio:368/640;object-fit:cover;border-radius:16px;border:1px solid var(--border);background:#000;box-shadow:0 0 50px rgba(92,242,246,.18)}
   .setupvid p{text-align:center;color:var(--muted);font-size:14px;margin-top:10px}
-  @media (max-width:1100px){nav ul{gap:16px}nav ul li:last-child{display:none}}
+  @media (max-width:1320px){nav ul{gap:16px}nav ul li:last-child{display:none}}
   @media (max-width:920px){nav ul{display:none}}
   @media (max-width:760px){
     nav ul{display:none}
@@ -202,11 +208,11 @@
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#start">Get started</a></li>
       <li><a href="#faq">FAQ</a></li>
-      <li><a class="gh" href="https://github.com/Volkov-Dev/keyflare-rgb" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
+      <li><a class="gh" href="https://github.com/Volkov-Dev/keyflare-control" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
     </ul>
     <div class="navright">
-      <a class="btn small gh" href="https://github.com/Volkov-Dev/keyflare-rgb" target="_blank" rel="noopener" title="Keyflare Control on GitHub"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Star</span></a>
-      <a class="btn small main" data-dl="nav" href="https://github.com/Volkov-Dev/keyflare-rgb/releases/latest/download/Keyflare-Setup.exe">Download</a>
+      <a class="btn small gh" href="https://github.com/Volkov-Dev/keyflare-control" target="_blank" rel="noopener" title="Keyflare Control on GitHub"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Star</span></a>
+      <a class="btn small main" data-dl="nav" href="https://github.com/Volkov-Dev/keyflare-control/releases/latest/download/Keyflare-Setup.exe">Download</a>
     </div>
   </div>
 </nav>
@@ -217,15 +223,15 @@
     <h1>Your lights and fans.<br>One <span>lightweight</span> app.</h1>
     <p class="lead">Free for your keyboard, with simple fan presets on Windows. One optional upgrade lights up the rest of your setup and adds custom fan curves, all in sync. No bloat, no account, no subscription. Works with hundreds of devices from all major brands.</p>
     <div class="cta">
-      <a class="btn main" data-dl="hero" href="https://github.com/Volkov-Dev/keyflare-rgb/releases/latest/download/Keyflare-Setup.exe">⬇ Download free for Windows</a>
+      <a class="btn main" data-dl="hero" href="https://github.com/Volkov-Dev/keyflare-control/releases/latest/download/Keyflare-Setup.exe">⬇ Download free for Windows</a>
       <a class="btn" href="https://openrgb.org/devices.html" target="_blank" rel="noopener">Is my device supported?</a>
     </div>
     <p class="other">Also on
-      <a data-dl="alt" href="https://github.com/Volkov-Dev/keyflare-rgb/releases/latest/download/Keyflare-macOS.zip">macOS (beta)</a>·
-      <a data-dl="alt2" href="https://github.com/Volkov-Dev/keyflare-rgb/releases/latest/download/Keyflare-Linux.tar.gz">Linux (beta)</a>·
-      <a href="https://github.com/Volkov-Dev/keyflare-rgb/releases/latest/download/Keyflare-Windows-Portable.zip">Windows portable</a>
+      <a data-dl="alt" href="https://github.com/Volkov-Dev/keyflare-control/releases/latest/download/Keyflare-macOS.zip">macOS (beta)</a>·
+      <a data-dl="alt2" href="https://github.com/Volkov-Dev/keyflare-control/releases/latest/download/Keyflare-Linux.tar.gz">Linux (beta)</a>·
+      <a href="https://github.com/Volkov-Dev/keyflare-control/releases/latest/download/Keyflare-Windows-Portable.zip">Windows portable</a>
     </p>
-    <p class="other"><a class="gh" href="https://github.com/Volkov-Dev/keyflare-rgb" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>⭐ Star Keyflare Control on GitHub to follow new releases</a></p>
+    <p class="other"><a class="gh" href="https://github.com/Volkov-Dev/keyflare-control" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>⭐ Star Keyflare Control on GitHub to follow new releases</a></p>
 
     <div class="kb hero-vid"><video src="media/hero-typing.mp4" autoplay muted loop playsinline aria-label="A keyboard lighting up as someone types with Keyflare Control"></video></div>
   </div>
@@ -240,6 +246,19 @@
       <div class="clip"><video src="media/music-gaming.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Keyboard lights reacting to the sound of a game"></video><p><b>Lights that follow your game</b>Music effects react to whatever your PC is playing.</p></div>
       <div class="clip"><video src="media/key-reactions.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Keys lighting up while typing"></video><p><b>Keys react as you type</b>Pick a color and watch every keypress light up (Pro).</p></div>
       <div class="clip"><video src="media/live-rainbow-spiral.mp4" autoplay muted loop playsinline preload="metadata" aria-label="A keyboard showing the Rainbow Spiral effect"></video><p><b>16 free effects</b>Rainbow Spiral, Ocean, Fire, Matrix and more.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="inside">
+  <div class="wrap">
+    <h2>Inside the app</h2>
+    <p class="sub">Real screenshots from a real PC. Everything is on one clean screen, with no account and no ads.</p>
+    <div class="shots">
+      <figure class="shot"><img src="media/shot-keyboard.jpg" width="1100" height="814" loading="lazy" alt="Keyflare Control's keyboard page: a live preview of the keyboard and a grid of lighting effects"><figcaption><b>Pick an effect, see it live</b>The preview shows exactly what your keyboard is doing.</figcaption></figure>
+      <figure class="shot"><img src="media/shot-fans.jpg" width="1100" height="809" loading="lazy" alt="Keyflare Control's Fans page: fan modes from Quiet to Performance, and live CPU, GPU and motherboard temperatures"><figcaption><b>Quiet while you work, cool while you play</b>Fan modes and live temperatures on one page (Windows, beta).</figcaption></figure>
+      <figure class="shot"><img src="media/shot-devices.jpg" width="1100" height="809" loading="lazy" alt="Keyflare Control's Devices page listing a keyboard and a graphics card"><figcaption><b>All your gear in one place</b>Keyboard, graphics card, LED strips and more.</figcaption></figure>
+      <figure class="shot"><img src="media/shot-fan-curves.jpg" width="1100" height="810" loading="lazy" alt="Keyflare Control's fan curve editor with four temperature points"><figcaption><b>Your own fan curves</b>Set how fast fans spin at each temperature (ULTIMATE).</figcaption></figure>
     </div>
   </div>
 </section>
@@ -323,7 +342,7 @@
           <li>Lights off when idle</li>
           <li>Fan control presets and live temperatures (Windows, beta)</li>
         </ul>
-        <a class="btn" data-dl="plan" href="https://github.com/Volkov-Dev/keyflare-rgb/releases/latest/download/Keyflare-Setup.exe">Download free</a>
+        <a class="btn" data-dl="plan" href="https://github.com/Volkov-Dev/keyflare-control/releases/latest/download/Keyflare-Setup.exe">Download free</a>
       </div>
       <div class="plan pro">
         <span class="tag quiet">KEYBOARD, WITH EXTRAS</span>
@@ -357,7 +376,7 @@
         <p class="for">Already have Pro? Upgrade for just $5 more.</p>
       </div>
     </div>
-    <p class="fine">Prices are in US dollars, plus tax where it applies. After checkout you get a license key to paste into the app. <b>Not sure about your gear?</b> The free app shows which of your devices ULTIMATE can light up before you pay. <a href="https://volkov-dev.github.io/keyflare-rgb/legal.html#refunds">14-day refund</a> if a supported device doesn't work.</p>
+    <p class="fine">Prices are in US dollars, plus tax where it applies. After checkout you get a license key to paste into the app. <b>Not sure about your gear?</b> The free app shows which of your devices ULTIMATE can light up before you pay. <a href="https://volkov-dev.github.io/keyflare-control/legal.html#refunds">14-day refund</a> if a supported device doesn't work.</p>
   </div>
 </section>
 
@@ -388,7 +407,7 @@
     <div class="grid">
       <div class="card"><div class="ic">🛠️</div><h3>Built by GitHub, not by hand</h3><p>Every download is built automatically on GitHub's servers and published straight to the official releases page. Nothing is rebuilt or swapped on a personal PC.</p></div>
       <div class="card"><div class="ic">🔍</div><h3>Checked by about 70 antivirus engines</h3><p>Each release is checked on VirusTotal, a free Google service that runs a file through dozens of antivirus scanners at once. The reports are linked below.</p></div>
-      <div class="card"><div class="ic">🔒</div><h3>Nothing collected</h3><p>No account, no telemetry (usage tracking), no ads, and it never records what you type. The <a href="https://volkov-dev.github.io/keyflare-rgb/legal.html#privacy">privacy policy</a> lists everything it contacts.</p></div>
+      <div class="card"><div class="ic">🔒</div><h3>Nothing collected</h3><p>No account, no telemetry (usage tracking), no ads, and it never records what you type. The <a href="https://volkov-dev.github.io/keyflare-control/legal.html#privacy">privacy policy</a> lists everything it contacts.</p></div>
       <div class="card"><div class="ic">🛡️</div><h3>Runs as a normal app</h3><p>Keyflare Control installs just for you and needs no admin rights. Only the optional fan control asks Windows for permission, because changing fan speeds requires it.</p></div>
     </div>
 
@@ -396,7 +415,7 @@
       <h3>See the scan reports</h3>
       <p>Every new release is uploaded to VirusTotal automatically, and the results are added to its release notes with a link to the full report for each file. You'll also find each file's SHA-256 fingerprint there, a code unique to that exact file. If yours matches, it's exactly the file I published.</p>
       <p>Nearly every engine finds nothing. One or two "heuristic" scanners, which guess from patterns instead of looking for known threats, sometimes flag apps built with Python, like this one. That's a well-known false positive, and I report it to the antivirus company when it happens.</p>
-      <a class="btn small" href="https://github.com/Volkov-Dev/keyflare-rgb/releases/latest" target="_blank" rel="noopener" style="margin-top:6px">See the latest scan reports</a>
+      <a class="btn small" href="https://github.com/Volkov-Dev/keyflare-control/releases/latest" target="_blank" rel="noopener" style="margin-top:6px">See the latest scan reports</a>
     </div>
 
     <div class="grid" style="margin-top:28px">
@@ -418,7 +437,7 @@
     <details><summary>Does it go online? Do I need an account?</summary><p>No account, no telemetry (usage tracking), no ads. It goes online only to check a Pro or ULTIMATE license key with Polar, our payment provider, and once a day to look for a new version (you can turn that off in Settings). With ULTIMATE, it also talks to the lights you add, over your own home network.</p></details>
     <details><summary>Why does Windows warn me during install?</summary><p>Keyflare Control isn't code-signed, because that means paying Microsoft a monthly fee, and I'd rather keep the app free and the upgrades cheap. Windows simply doesn't recognize the publisher yet. Click More info, then Run anyway. Every release is checked on VirusTotal; see <a href="#safety">Safe to install</a> for the reports.</p></details>
     <details><summary>Are Pro and ULTIMATE subscriptions?</summary><p>No. You pay once and it's yours: US$5 for Pro, US$10 for ULTIMATE. Your license key unlocks it in the app.</p></details>
-    <details><summary>Can I get a refund?</summary><p>Yes, within 14 days, if Pro or ULTIMATE doesn't work with your supported device and we can't fix it together. Email <a href="mailto:keyflarergb.support@gmail.com">keyflarergb.support@gmail.com</a>. Full details in the <a href="https://volkov-dev.github.io/keyflare-rgb/legal.html#refunds">refund policy</a>.</p></details>
+    <details><summary>Can I get a refund?</summary><p>Yes, within 14 days, if Pro or ULTIMATE doesn't work with your supported device and we can't fix it together. Email <a href="mailto:keyflarergb.support@gmail.com">keyflarergb.support@gmail.com</a>. Full details in the <a href="https://volkov-dev.github.io/keyflare-control/legal.html#refunds">refund policy</a>.</p></details>
     <details><summary>I already have Pro. How do I get ULTIMATE?</summary><p>You get US$5 off, so ULTIMATE costs you just US$5 more. Open the Pro &amp; ULTIMATE page in the app to find your upgrade code. You'll get a new license key to paste in.</p></details>
     <details><summary>My RAM or motherboard lights don't show up. What can I do?</summary><p>On Windows, those parts may need <a href="https://pawnio.eu/" target="_blank" rel="noopener">PawnIO</a>, a small free driver. Install it, restart Keyflare Control, and click Rescan on the Devices page. Also make sure your brand's RGB app is closed.</p></details>
     <details><summary>Is this the same app as Keyflare RGB?</summary><p>Yes. Keyflare (later Keyflare RGB) is now called Keyflare Control, because it runs your fans as well as your lights. Your settings, profiles and Pro license carry over, and the download files keep their old names so updates keep working.</p></details>
@@ -432,8 +451,8 @@
       <p>Star the repo to help other people find Keyflare Control, and click Watch → Releases to hear about new effects first. Bug reports and effect ideas are welcome there too.</p>
     </div>
     <div class="cta">
-      <a class="btn main gh" href="https://github.com/Volkov-Dev/keyflare-rgb" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>⭐ Star on GitHub</a>
-      <a class="btn gh" href="https://github.com/Volkov-Dev/keyflare-rgb/issues/new" target="_blank" rel="noopener">💡 Suggest an effect</a>
+      <a class="btn main gh" href="https://github.com/Volkov-Dev/keyflare-control" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>⭐ Star on GitHub</a>
+      <a class="btn gh" href="https://github.com/Volkov-Dev/keyflare-control/issues/new" target="_blank" rel="noopener">💡 Suggest an effect</a>
     </div>
   </div>
 </section>
@@ -441,22 +460,22 @@
 <div class="final">
   <h2>Light it up</h2>
   <p class="sub">Free to download. Takes two minutes.</p>
-  <a class="btn main" data-dl="final" href="https://github.com/Volkov-Dev/keyflare-rgb/releases/latest/download/Keyflare-Setup.exe">⬇ Download Keyflare Control</a>
+  <a class="btn main" data-dl="final" href="https://github.com/Volkov-Dev/keyflare-control/releases/latest/download/Keyflare-Setup.exe">⬇ Download Keyflare Control</a>
 </div>
 
 <footer>
   <div class="wrap">
     <span>© 2026 <a href="https://volkov-dev.github.io/">Volkov-Dev</a>. All rights reserved. Keyflare Control is closed source and free to use. It is not affiliated with OpenRGB, ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX, Philips, Govee, Nanoleaf, LIFX, Yeelight, WLED or any other brand named here.</span>
     <span>
-      <a href="https://github.com/Volkov-Dev/keyflare-rgb" target="_blank" rel="noopener">GitHub</a> ·
-      <a href="https://github.com/Volkov-Dev/keyflare-rgb/releases">All downloads</a> ·
-      <a href="https://github.com/Volkov-Dev/keyflare-rgb/blob/main/LICENSE.txt">License</a> ·
+      <a href="https://github.com/Volkov-Dev/keyflare-control" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://github.com/Volkov-Dev/keyflare-control/releases">All downloads</a> ·
+      <a href="https://github.com/Volkov-Dev/keyflare-control/blob/main/LICENSE.txt">License</a> ·
       <a href="https://ko-fi.com/keyflare" target="_blank" rel="noopener">Ko-fi</a> ·
-      <a href="https://github.com/Volkov-Dev/keyflare-rgb/issues">Report a problem</a> ·
+      <a href="https://github.com/Volkov-Dev/keyflare-control/issues">Report a problem</a> ·
       <a href="mailto:keyflarergb.support@gmail.com">Support</a> ·
-      <a href="https://volkov-dev.github.io/keyflare-rgb/legal.html#privacy">Privacy</a> ·
-      <a href="https://volkov-dev.github.io/keyflare-rgb/legal.html#terms">Terms</a> ·
-      <a href="https://volkov-dev.github.io/keyflare-rgb/legal.html#refunds">Refunds</a>
+      <a href="https://volkov-dev.github.io/keyflare-control/legal.html#privacy">Privacy</a> ·
+      <a href="https://volkov-dev.github.io/keyflare-control/legal.html#terms">Terms</a> ·
+      <a href="https://volkov-dev.github.io/keyflare-control/legal.html#refunds">Refunds</a>
     </span>
   </div>
 </footer>
@@ -465,7 +484,7 @@
 /* Point the download buttons at the right file for the visitor's system. Windows (or unknown) keeps the default links. */
 (function(){
   try{
-    var D="https://github.com/Volkov-Dev/keyflare-rgb/releases/latest/download/";
+    var D="https://github.com/Volkov-Dev/keyflare-control/releases/latest/download/";
     var ua=navigator.userAgent||"";
     var pf=((navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||"");
     var os="win";
@@ -489,5 +508,7 @@
   }catch(e){}
 })();
 </script>
+<script data-goatcounter="https://keyflare.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

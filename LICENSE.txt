@@ -47,4 +47,4 @@ Keyflare Control was previously called Keyflare RGB and, before that, Keyflare; 
 8. Ending this agreement
    This license ends automatically if you break these terms. If it ends, you must uninstall Keyflare Control.
 
-Questions: keyflarergb.support@gmail.com or https://github.com/Volkov-Dev/keyflare-rgb
+Questions: keyflarergb.support@gmail.com or https://github.com/Volkov-Dev/keyflare-control

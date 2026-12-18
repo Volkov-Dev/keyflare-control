@@ -5,13 +5,24 @@
 <p align="center"><b>One lightweight app for your PC's lights and fans. No bloat, no account, no subscription.</b></p>
 
 <p align="center">
-  <a href="https://volkov-dev.github.io/keyflare-rgb/"><b>Website</b></a> ·
+  <a href="https://volkov-dev.github.io/keyflare-control/"><b>Website</b></a> ·
   <a href="../../releases/latest"><b>Download for free</b></a> ·
   <a href="https://openrgb.org/devices.html">Is my device supported?</a> ·
   <a href="https://ko-fi.com/keyflare">Support on Ko-fi</a>
 </p>
 
 <p align="center"><img src="media/readme-rainbow.gif" alt="Keyflare Control lighting up a keyboard" width="800"></p>
+
+## Inside the app
+
+<p align="center">
+  <img src="media/shot-keyboard.jpg" alt="Keyboard page with a live preview and lighting effects" width="49%">
+  <img src="media/shot-fans.jpg" alt="Fans page with fan modes and live temperatures" width="49%">
+</p>
+<p align="center">
+  <img src="media/shot-devices.jpg" alt="Devices page listing a keyboard and a graphics card" width="49%">
+  <img src="media/shot-fan-curves.jpg" alt="Fan curve editor" width="49%">
+</p>
 
 ---
 
@@ -66,7 +77,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 - **Everything free stays free.** Pro and ULTIMATE are one-time purchases, not subscriptions. They are how you help keep Keyflare Control going.
 - **ULTIMATE includes everything in Pro.** Already have Pro? Upgrade for just US$5 more.
 - **Not sure about your gear?** The free app's Devices page lists exactly which of your devices ULTIMATE can light up, before you pay.
-- Prices are in US dollars. You buy on the [website](https://volkov-dev.github.io/keyflare-rgb/#pricing) and unlock with a license key in the app.
+- Prices are in US dollars. You buy on the [website](https://volkov-dev.github.io/keyflare-control/#pricing) and unlock with a license key in the app.
 
 ## Get started in 2 minutes
 
@@ -148,19 +159,19 @@ Fan control reads your temperatures and fan speeds on your own PC, through a sma
 
 With ULTIMATE, the app talks to the network lights you add (WLED, Hue, Govee, Nanoleaf, LIFX, Yeelight, DDP and E1.31), directly over your own home network. Nothing about them is sent anywhere else.
 
-Full details: [Privacy Policy](https://volkov-dev.github.io/keyflare-rgb/legal.html#privacy) · [Terms](https://volkov-dev.github.io/keyflare-rgb/legal.html#terms) · [Refund Policy](https://volkov-dev.github.io/keyflare-rgb/legal.html#refunds)
+Full details: [Privacy Policy](https://volkov-dev.github.io/keyflare-control/legal.html#privacy) · [Terms](https://volkov-dev.github.io/keyflare-control/legal.html#terms) · [Refund Policy](https://volkov-dev.github.io/keyflare-control/legal.html#refunds)
 
 ## Support
 
 - Email: [keyflarergb.support@gmail.com](mailto:keyflarergb.support@gmail.com)
 - Bugs and effect ideas: [Issues](../../issues) (please don't post your license key)
-- **14-day refund** if Pro or ULTIMATE doesn't work with your supported device and we can't fix it together. [Details](https://volkov-dev.github.io/keyflare-rgb/legal.html#refunds)
+- **14-day refund** if Pro or ULTIMATE doesn't work with your supported device and we can't fix it together. [Details](https://volkov-dev.github.io/keyflare-control/legal.html#refunds)
 
 ## Help Keyflare Control grow
 
 - ⭐ **Star this repo.** It helps other people find it.
 - 🐛 **Report bugs or ask for effects** in [Issues](../../issues).
-- 💜 **Tip on [Ko-fi](https://ko-fi.com/keyflare)** or grab **Pro** or **ULTIMATE** on the [website](https://volkov-dev.github.io/keyflare-rgb/#pricing).
+- 💜 **Tip on [Ko-fi](https://ko-fi.com/keyflare)** or grab **Pro** or **ULTIMATE** on the [website](https://volkov-dev.github.io/keyflare-control/#pricing).
 
 ## License
 
