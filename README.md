@@ -1,8 +1,8 @@
-<p align="center"><img src="logo.png" alt="Keyflare RGB logo" width="200"></p>
+<p align="center"><img src="logo.png" alt="Keyflare Control logo" width="200"></p>
 
-<h1 align="center">Keyflare RGB</h1>
+<h1 align="center">Keyflare Control</h1>
 
-<p align="center"><b>One lightweight app for all your RGB, and now your fans. No bloat, no account, no subscription.</b></p>
+<p align="center"><b>One lightweight app for your PC's lights and fans. No bloat, no account, no subscription.</b></p>
 
 <p align="center">
   <a href="https://volkov-dev.github.io/keyflare-rgb/"><b>Website</b></a> ·
@@ -11,7 +11,7 @@
   <a href="https://ko-fi.com/keyflare">Support on Ko-fi</a>
 </p>
 
-<p align="center"><img src="media/readme-rainbow.gif" alt="Keyflare RGB lighting up a keyboard" width="800"></p>
+<p align="center"><img src="media/readme-rainbow.gif" alt="Keyflare Control lighting up a keyboard" width="800"></p>
 
 ---
 
@@ -19,11 +19,11 @@
 
 Armoury Crate, iCUE, Synapse, G HUB: every brand wants you to install its own heavy suite. That usually means background services, sign-ins and forced updates, all just to turn some lights on.
 
-**Keyflare RGB is the simple alternative.** It is free for your keyboard, and one optional upgrade lights up the rest of your setup.
+**Keyflare Control is the simple alternative.** It is free for your keyboard, and one optional upgrade lights up the rest of your setup.
 
 - 🪶 **Lightweight.** About 60 MB of memory with a keyboard, sitting quietly in your tray.
 - 🚫 **No bloatware.** No account, no telemetry, no ads, no extra services.
-- 🔀 **One app for many brands.** Works with hundreds of devices from ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX and more, through [OpenRGB](https://openrgb.org) (the free lighting engine Keyflare RGB uses).
+- 🔀 **One app for many brands.** Works with hundreds of devices from ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX and more, through [OpenRGB](https://openrgb.org) (the free lighting engine Keyflare Control uses).
 - 💸 **Free to use, pay once for more.** No subscription, ever. Pro and ULTIMATE are one-time unlocks.
 - ✨ **Actually fun.** 16 free effects, music-reactive lighting, and keys that light up as you type.
 - 🌀 **Fan control (new, Windows, beta).** Quiet while you work, cool while you play. Presets are free; your own fan curves come with ULTIMATE.
@@ -42,7 +42,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 
 ## Pick what fits you
 
-| | **Keyflare RGB**<br>Free, forever | **Pro**<br>US$5, one time | **ULTIMATE**<br>US$10, one time |
+| | **Keyflare Control**<br>Free, forever | **Pro**<br>US$5, one time | **ULTIMATE**<br>US$10, one time |
 |---|:---:|:---:|:---:|
 | 16 effects, including Music Pulse | ✅ | ✅ | ✅ |
 | Live on-screen keyboard preview | ✅ | ✅ | ✅ |
@@ -63,7 +63,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 | **Your own fan curves** for every fan: follow the CPU, GPU or motherboard, rename fans, test with one click (Windows, beta) | | | ✅ |
 | Lights up | Keyboard | Keyboard | Everything OpenRGB can see |
 
-- **Everything free stays free.** Pro and ULTIMATE are one-time purchases, not subscriptions. They are how you help keep Keyflare RGB going.
+- **Everything free stays free.** Pro and ULTIMATE are one-time purchases, not subscriptions. They are how you help keep Keyflare Control going.
 - **ULTIMATE includes everything in Pro.** Already have Pro? Upgrade for just US$5 more.
 - **Not sure about your gear?** The free app's Devices page lists exactly which of your devices ULTIMATE can light up, before you pay.
 - Prices are in US dollars. You buy on the [website](https://volkov-dev.github.io/keyflare-rgb/#pricing) and unlock with a license key in the app.
@@ -83,7 +83,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 
 ## Compatibility
 
-**Keyboards (free, Pro and ULTIMATE).** Keyflare RGB works with any keyboard that OpenRGB supports: hundreds of models from all major brands.
+**Keyboards (free, Pro and ULTIMATE).** Keyflare Control works with any keyboard that OpenRGB supports: hundreds of models from all major brands.
 
 **Everything else (ULTIMATE).** ULTIMATE lights up the other devices OpenRGB can see on your PC:
 
@@ -102,14 +102,14 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 - **Yeelight** lights with "LAN Control" switched on (beta). They follow slowly, about one change a second
 - **LED controllers** that speak DDP or E1.31 (sACN), such as ESPixelStick and Falcon (beta)
 
-**Optional brand apps (ULTIMATE).** If OpenRGB doesn't light your Razer or Corsair gear, Keyflare RGB can go through Razer Synapse or Corsair iCUE instead. Heads up: those apps are big and must stay running in the background, so this is off until you switch it on.
+**Optional brand apps (ULTIMATE).** If OpenRGB doesn't light your Razer or Corsair gear, Keyflare Control can go through Razer Synapse or Corsair iCUE instead. Heads up: those apps are big and must stay running in the background, so this is off until you switch it on.
 
 **Each device, its own look (ULTIMATE).** The app opens on your devices. Pick one to see its own live preview, then let it follow your keyboard, give it its own effect, colours and speed, or switch it off. Each profile remembers every device, so switching profiles changes your whole setup at once.
 
-**Fan control (Windows, beta).** Keyflare RGB can also set your fan speeds, on most desktop motherboards. It needs [PawnIO](https://pawnio.eu/), a small free driver, and Windows asks for permission each time fan control starts. Safety comes first:
+**Fan control (Windows, beta).** Keyflare Control can also set your fan speeds, on most desktop motherboards. It needs [PawnIO](https://pawnio.eu/), a small free driver, and Windows asks for permission each time fan control starts. Safety comes first:
 
 - Fans never drop below 30 %, and go to full speed at 85 °C or if a temperature sensor stops reading.
-- When Keyflare RGB closes, your motherboard takes over again.
+- When Keyflare Control closes, your motherboard takes over again.
 - Pumps and graphics card fans are left alone, and laptops are view-only. Pump on a normal fan header? Switch it to "Leave alone" in the app.
 - Playing FACEIT games? FACEIT may block PawnIO, so turn fan control off and remove PawnIO first.
 
@@ -121,7 +121,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 - **ARGB strips on a motherboard header** often report no lights until you tell the app how many LEDs the strip has. The Devices page asks you.
 - **Hue lights change color smoothly, not instantly.** That is how Hue bridges work. Hue and Govee lights follow the overall color of your effect, and they stay off in the app until you switch them on.
 - Per-key effects need a per-key RGB keyboard. Zone-lit keyboards show effects by zone.
-- **Not listed?** Request it on [OpenRGB's issue tracker](https://codeberg.org/OpenRGB/OpenRGB/issues). Once OpenRGB supports it, Keyflare RGB does too.
+- **Not listed?** Request it on [OpenRGB's issue tracker](https://codeberg.org/OpenRGB/OpenRGB/issues). Once OpenRGB supports it, Keyflare Control does too.
 
 | | Windows 10/11 | macOS | Linux |
 |---|---|---|---|
@@ -134,7 +134,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 ## Privacy
 
 **Does it record what I type?**
-No. Keyflare RGB notices which key was pressed only to light up that key. It never records, stores or sends what you type.
+No. Keyflare Control notices which key was pressed only to light up that key. It never records, stores or sends what you type.
 
 **Do I need an account?**
 No. There is no sign-in, no telemetry (usage tracking) and no ads.
@@ -156,7 +156,7 @@ Full details: [Privacy Policy](https://volkov-dev.github.io/keyflare-rgb/legal.h
 - Bugs and effect ideas: [Issues](../../issues) (please don't post your license key)
 - **14-day refund** if Pro or ULTIMATE doesn't work with your supported device and we can't fix it together. [Details](https://volkov-dev.github.io/keyflare-rgb/legal.html#refunds)
 
-## Help Keyflare RGB grow
+## Help Keyflare Control grow
 
 - ⭐ **Star this repo.** It helps other people find it.
 - 🐛 **Report bugs or ask for effects** in [Issues](../../issues).
@@ -164,6 +164,6 @@ Full details: [Privacy Policy](https://volkov-dev.github.io/keyflare-rgb/legal.h
 
 ## License
 
-Keyflare RGB is closed source and free to use. © 2026 Volkov-Dev. All rights reserved. See the [license](LICENSE.txt) for the full terms. Keyflare RGB was previously called Keyflare.
+Keyflare Control is closed source and free to use. © 2026 Volkov-Dev. All rights reserved. See the [license](LICENSE.txt) for the full terms. Keyflare Control was previously called Keyflare RGB, and before that Keyflare.
 
-Keyflare RGB uses [OpenRGB](https://openrgb.org) (GPLv2) as its lighting engine. OpenRGB is downloaded separately and runs as its own program. Keyflare RGB is not affiliated with OpenRGB, ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX, Philips, Govee, Nanoleaf, LIFX, Yeelight, WLED or any other brand mentioned here. Fan control uses [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL 2.0, unmodified); PawnIO is installed separately.
+Keyflare Control uses [OpenRGB](https://openrgb.org) (GPLv2) as its lighting engine. OpenRGB is downloaded separately and runs as its own program. Keyflare Control is not affiliated with OpenRGB, ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX, Philips, Govee, Nanoleaf, LIFX, Yeelight, WLED or any other brand mentioned here. Fan control uses [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL 2.0, unmodified); PawnIO is installed separately.
