@@ -26,9 +26,9 @@
 
 ---
 
-## Tired of a different RGB app for every brand?
+## Tired of a different RGB and fan app for every brand?
 
-Armoury Crate, iCUE, Synapse, G HUB: every brand wants you to install its own heavy suite. That usually means background services, sign-ins and forced updates, all just to turn some lights on.
+Armoury Crate, iCUE, Synapse, G HUB: every brand wants you to install its own heavy suite. That usually means background services, sign-ins and forced updates, all just to turn some lights on and keep your fans quiet.
 
 **Keyflare Control is the simple alternative.** It is free for your keyboard, and one optional upgrade lights up the rest of your setup.
 
@@ -81,16 +81,18 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 
 ## Get started in 2 minutes
 
-1. **Close your old RGB app** (Armoury Crate, iCUE, Synapse, SignalRGB). Only one app can control your lights at a time.
+1. **Close your old RGB and fan apps** (Armoury Crate, iCUE, Synapse, SignalRGB, FanControl, SpeedFan). Only one app can control your lights and fans at a time.
 2. **Download** for your system from [Releases](../../releases/latest):
    - **Windows:** `Keyflare-Setup.exe`. It sets up OpenRGB for you.
    - **macOS:** `Keyflare-macOS.zip`. Unzip, move to Applications, then right-click > Open the first time. On macOS 15 or newer, go to System Settings > Privacy & Security and click Open Anyway instead.
    - **Linux:** `Keyflare-Linux.tar.gz`. Extract and run `./Keyflare`.
-3. **Pick an effect.** That's it.
+3. **Pick an effect and a fan mode.** That's it.
 
 > Windows may show "Windows protected your PC" because the app isn't code-signed yet. Click **More info > Run anyway**. You can scan any download on [VirusTotal](https://www.virustotal.com) first.
 
 > The download and program files are still named `Keyflare`. That is on purpose, so updates keep working for everyone who installed it under the old name.
+
+> **Updating:** when a new version is out, a card appears under the menu. On Windows (from v4.9), click **Update now** and Keyflare Control downloads, checks and installs it, then reopens by itself.
 
 ## Compatibility
 
