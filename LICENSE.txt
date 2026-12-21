@@ -11,7 +11,8 @@ Keyflare Control was previously called Keyflare RGB and, before that, Keyflare; 
 
 2. What you may not do
    - Copy, share, re-upload, sell, rent or redistribute Keyflare Control, its installers or its files, except by sharing the official download link.
-   - Modify, decompile, disassemble or reverse engineer Keyflare Control, except where the law allows it.
+   - Modify, decompile, disassemble or reverse engineer Keyflare Control, except where the law allows it. This does
+     not limit your rights under the licenses of the open-source libraries listed in section 7 (see the LGPL note there).
    - Remove or get around the Pro or ULTIMATE license check, or share your license key.
    - Use the Keyflare Control name or logo for another product.
 
@@ -34,9 +35,13 @@ Keyflare Control was previously called Keyflare RGB and, before that, Keyflare; 
 7. Third-party software
    - OpenRGB (GPL v2) is downloaded from openrgb.org by the installer and runs as a separate program. It is not part of Keyflare Control and is covered by its own license: https://openrgb.org
    - Keyflare Control includes these libraries under their own licenses:
-     CustomTkinter (MIT), Pillow (MIT-CMU), NumPy (BSD), SoundCard (BSD-3-Clause),
-     pynput (LGPL v3), pystray (LGPL v3), Python (PSF License).
-     The LGPL libraries are used unmodified; their source code is available from https://pypi.org.
+     Qt and Qt for Python (PySide6) (LGPL v3, (c) The Qt Company Ltd and contributors), Pillow (MIT-CMU),
+     NumPy (BSD), SoundCard (BSD-3-Clause), pynput (LGPL v3), Python (PSF License).
+     The LGPL libraries are used unmodified and are separate, replaceable files in the app's folder: you may replace
+     them with your own builds of compatible versions, and you may reverse engineer Keyflare Control as far as needed to
+     debug such a replacement. Their source code is available from https://code.qt.io,
+     https://download.qt.io/official_releases/QtForPython/ and https://pypi.org, and on request for three years
+     from keyflarergb.support@gmail.com. The full LGPL and GPL texts are in the licenses folder inside the app.
    - Fan control (Windows) uses LibreHardwareMonitorLib (MPL 2.0, unmodified, source:
      https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) and HidSharp (Apache 2.0). Full notices are in
      OPEN-SOURCE-NOTICES.txt next to the fan helper. The PawnIO driver is not included; you install it yourself

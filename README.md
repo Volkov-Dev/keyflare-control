@@ -20,7 +20,7 @@
   <img src="media/shot-fans.jpg" alt="Fans page with fan modes and live temperatures" width="49%">
 </p>
 <p align="center">
-  <img src="media/shot-devices.jpg" alt="Devices page listing a keyboard and a graphics card" width="49%">
+  <img src="media/shot-devices.jpg" alt="Devices page listing a keyboard, mouse, graphics card, RAM and an LED strip" width="49%">
   <img src="media/shot-fan-curves.jpg" alt="Fan curve editor" width="49%">
 </p>
 
@@ -32,7 +32,7 @@ Armoury Crate, iCUE, Synapse, G HUB: every brand wants you to install its own he
 
 **Keyflare Control is the simple alternative.** It is free for your keyboard, and one optional upgrade lights up the rest of your setup.
 
-- 🪶 **Lightweight.** About 60 MB of memory with a keyboard, sitting quietly in your tray.
+- 🪶 **Lightweight.** About 130 MB of memory, sitting quietly in your tray.
 - 🚫 **No bloatware.** No account, no telemetry, no ads, no extra services.
 - 🔀 **One app for many brands.** Works with hundreds of devices from ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX and more, through [OpenRGB](https://openrgb.org) (the free lighting engine Keyflare Control uses).
 - 💸 **Free to use, pay once for more.** No subscription, ever. Pro and ULTIMATE are one-time unlocks.
@@ -85,7 +85,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 2. **Download** for your system from [Releases](../../releases/latest):
    - **Windows:** `Keyflare-Setup.exe`. It sets up OpenRGB for you.
    - **macOS:** `Keyflare-macOS.zip`. Unzip, move to Applications, then right-click > Open the first time. On macOS 15 or newer, go to System Settings > Privacy & Security and click Open Anyway instead.
-   - **Linux:** `Keyflare-Linux.tar.gz`. Extract and run `./Keyflare`.
+   - **Linux:** `Keyflare-Linux.tar.gz`. Extract it, open the `Keyflare` folder and run `./Keyflare`.
 3. **Pick an effect and a fan mode.** That's it.
 
 > Windows may show "Windows protected your PC" because the app isn't code-signed yet. Click **More info > Run anyway**. You can scan any download on [VirusTotal](https://www.virustotal.com) first.
@@ -119,7 +119,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 
 **Each device, its own look (ULTIMATE).** The app opens on your devices. Pick one to see its own live preview, then let it follow your keyboard, give it its own effect, colours and speed, or switch it off. Each profile remembers every device, so switching profiles changes your whole setup at once.
 
-**Fan control (Windows, beta).** Keyflare Control can also set your fan speeds, on most desktop motherboards. It needs [PawnIO](https://pawnio.eu/), a small free driver, and Windows asks for permission each time fan control starts. Safety comes first:
+**Fan control (Windows, beta).** Keyflare Control can also set your fan speeds, on most desktop motherboards. It needs [PawnIO](https://pawnio.eu/), a small free driver, and Windows asks for permission once, the first time you turn fan control on. Safety comes first:
 
 - Fans never drop below 30 %, and go to full speed at 85 °C or if a temperature sensor stops reading.
 - When Keyflare Control closes, your motherboard takes over again.
