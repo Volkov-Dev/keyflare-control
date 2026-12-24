@@ -37,6 +37,7 @@ Armoury Crate, iCUE, Synapse, G HUB: every brand wants you to install its own he
 - 🔀 **One app for many brands.** Works with hundreds of devices from ASUS, Corsair, Razer, Logitech, SteelSeries, HyperX and more, through [OpenRGB](https://openrgb.org) (the free lighting engine Keyflare Control uses).
 - 💸 **Free to use, pay once for more.** No subscription, ever. Pro and ULTIMATE are one-time unlocks.
 - ✨ **Actually fun.** 16 free effects, music-reactive lighting, and keys that light up as you type.
+- 🔒 **Lock keys that glow (new).** Caps Lock, Num Lock and Scroll Lock light up in your color while they're on. Free.
 - 🌀 **Fan control (new, Windows, beta).** Quiet while you work, cool while you play. Presets are free; your own fan curves come with ULTIMATE.
 
 ## See it live
@@ -59,6 +60,7 @@ Pick an effect and your keyboard changes on the spot. Filmed on real keyboards.
 | Live on-screen keyboard preview | ✅ | ✅ | ✅ |
 | Choose which way effects travel: left to right, top to bottom, diagonals and more | ✅ | ✅ | ✅ |
 | Unlimited profiles, import and share | ✅ | ✅ | ✅ |
+| **Lock keys glow** in your color while on: Caps Lock, Num Lock, Scroll Lock (solid, breathe, blink or rainbow) | ✅ | ✅ | ✅ |
 | Tray app, start at login, hotkeys, idle lights-off | ✅ | ✅ | ✅ |
 | **Key Reactions**: Key Fade, Ripple, Cross, Spread, Typing Heatmap | | ✅ | ✅ |
 | **Every music effect**: Spectrum, Center Bars, Music Rainbow | | ✅ | ✅ |
