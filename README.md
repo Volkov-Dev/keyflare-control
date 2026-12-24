@@ -13,8 +13,21 @@
 
 <p align="center"><img src="media/readme-rainbow.gif" alt="Keyflare Control lighting up a keyboard" width="800"></p>
 
+## 🆕 New in 6.3: lock keys that glow, free for everyone
+
+<p align="center"><img src="media/lock-keys.gif" alt="Caps Lock glowing pink on the live keyboard preview while it's on, then going back to the effect when it's off" width="800"></p>
+
+Never type in ALL CAPS by accident again. While **Caps Lock**, **Num Lock** or **Scroll Lock** is on, its key glows in your color, right on top of any effect.
+
+- Pick a color for each key, and a style: **Solid, Breathe, Blink or Rainbow**.
+- Works with every effect and every profile.
+- **Free in every plan.** No upgrade needed. Open your keyboard, then the **Lock keys** tab.
+
 ## Inside the app
 
+<p align="center">
+  <img src="media/shot-lock-keys.jpg" alt="Lock keys tab: Caps Lock set to pink and Num Lock set to orange, glowing on the live preview" width="98%">
+</p>
 <p align="center">
   <img src="media/shot-keyboard.jpg" alt="Keyboard page with a live preview and lighting effects" width="49%">
   <img src="media/shot-fans.jpg" alt="Fans page with fan modes and live temperatures" width="49%">

@@ -88,6 +88,19 @@
   .vt .ok{color:#7CF2A8;font-size:14px;font-weight:700;white-space:nowrap}
   /* Sections */
   section{padding:80px 0}
+  .newpill{display:inline-flex;align-items:center;gap:8px;margin:0 0 22px;padding:7px 14px;border-radius:999px;background:rgba(255,95,200,.12);border:1px solid rgba(255,95,200,.45);color:var(--text);font-size:14px;font-weight:600}
+  .newpill b{color:#061018;background:var(--pink);border-radius:6px;padding:1px 7px;font-size:12px;letter-spacing:.5px}
+  .newpill:hover{border-color:var(--pink)}
+  .lockfeat{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center}
+  .lockfeat .vid{background:#05070f;border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 0 50px rgba(255,95,200,.22)}
+  .lockfeat .vid video{display:block;width:100%;height:auto}
+  .lockfeat h2{text-align:left;margin-top:10px}
+  .lockfeat ul{list-style:none;padding:0;margin:16px 0 0;color:var(--muted)}
+  .lockfeat li{margin:8px 0}
+  .lockfeat li::before{content:"✓  ";color:var(--cyan)}
+  .freebadge{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.8px;color:#061018;background:var(--glow);border-radius:8px;padding:4px 10px}
+  .lockshot{margin:34px 0 0}
+  @media (max-width:860px){.lockfeat{grid-template-columns:1fr}}
   h2{font-size:clamp(28px,4vw,40px);text-align:center;margin-bottom:12px}
   .sub{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 44px}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
@@ -220,6 +233,7 @@
 <header class="hero">
   <div class="wrap">
     <img class="logo" src="logo.png" alt="Keyflare Control logo">
+    <p><a class="newpill" href="#lockkeys"><b>NEW</b> Lock keys that glow, free for everyone →</a></p>
     <h1>Your lights and fans.<br>One <span>lightweight</span> app.</h1>
     <p class="lead">Free for your keyboard, with simple fan presets on Windows. One optional upgrade lights up the rest of your setup and adds custom fan curves, all in sync. No bloat, no account, no subscription. Works with hundreds of devices from all major brands.</p>
     <div class="cta">
@@ -236,6 +250,26 @@
     <div class="kb hero-vid"><video src="media/hero-typing.mp4" autoplay muted loop playsinline aria-label="A keyboard lighting up as someone types with Keyflare Control"></video></div>
   </div>
 </header>
+
+<section id="lockkeys">
+  <div class="wrap">
+    <div class="lockfeat">
+      <div class="vid"><video src="media/lock-keys.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Keyflare Control's keyboard preview: Caps Lock glows pink while it's on and goes back to the effect when it's off"></video></div>
+      <div>
+        <span class="freebadge">NEW · FREE FOR EVERYONE</span>
+        <h2>Lock keys that glow</h2>
+        <p style="color:var(--muted)">Never type in ALL CAPS by accident again. While Caps Lock, Num Lock or Scroll Lock is on, its key glows in your color, right on top of any effect.</p>
+        <ul>
+          <li>Pick a color for each key</li>
+          <li>Solid, Breathe, Blink or Rainbow</li>
+          <li>Works with every effect and every profile</li>
+          <li>Free in every plan, no upgrade needed</li>
+        </ul>
+      </div>
+    </div>
+    <figure class="shot lockshot"><img src="media/shot-lock-keys.jpg" width="1600" height="1119" loading="lazy" alt="Keyflare Control's Lock keys tab: Caps Lock set to pink and Num Lock set to orange, both glowing on the live keyboard preview"><figcaption><b>Turn it on in the Lock keys tab</b>Open your keyboard, pick the keys, colors and styles you want. Macs have Caps Lock only.</figcaption></figure>
+  </div>
+</section>
 
 <section id="live">
   <div class="wrap">
@@ -292,7 +326,7 @@
       <div class="card"><div class="ic">✨</div><h3>16 free effects</h3><p>Starry Night, Matrix, Fire, Aurora, Plasma, Rainbow Wave and more, with a live on-screen preview.</p></div>
       <div class="card"><div class="ic">🎵</div><h3>Music-reactive lighting</h3><p>Your lights pulse to whatever your PC is playing. Music Pulse is free; three more music effects come with Pro.</p></div>
       <div class="card"><div class="ic">⌨️</div><h3>Keys that react as you type</h3><p>Ripples, fades and a typing heatmap light up your real keyboard as you press keys (Pro).</p></div>
-      <div class="card"><div class="ic">🔒</div><h3>Lock keys that glow<span class="beta">NEW</span></h3><p>Caps Lock, Num Lock and Scroll Lock light up in your color while they're on: solid, breathing, blinking or rainbow. Free.</p></div>
+      <div class="card"><div class="ic">🔒</div><h3>Lock keys that glow<span class="beta">NEW</span></h3><p>Caps Lock, Num Lock and Scroll Lock light up in your color while they're on: solid, breathing, blinking or rainbow. <b>Free for everyone.</b></p></div>
       <div class="card"><div class="ic">🗂️</div><h3>Profiles and hotkeys</h3><p>Save unlimited looks, switch with a hotkey. With Pro on Windows, switch automatically when a game opens.</p></div>
       <div class="card"><div class="ic">🌀</div><h3>Fan control<span class="beta">BETA</span></h3><p>Quiet while you work, cool while you play. Live temperatures and fan presets are free on Windows; your own fan curves come with ULTIMATE.</p></div>
     </div>
@@ -338,7 +372,7 @@
           <li>16 lighting effects, including Music Pulse</li>
           <li>Live on-screen keyboard preview</li>
           <li>Choose which way effects travel</li>
-          <li>Lock keys glow in your color (Caps, Num, Scroll Lock)</li>
+          <li><b>New:</b> lock keys glow in your color (Caps, Num, Scroll Lock)</li>
           <li>Unlimited profiles</li>
           <li>Tray app, hotkeys, start with Windows</li>
           <li>Lights off when idle</li>
